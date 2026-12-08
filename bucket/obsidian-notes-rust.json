@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "description": "Write structured Markdown notes from Claude Code (or any script) into an Obsidian vault.",
+  "homepage": "https://github.com/jeffersongoncalves/obsidian-notes-rust",
+  "license": "MIT",
+  "notes": "Installs as `obsidian-notes`. Run `composer global remove jeffersongoncalves/obsidian-notes-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.0/obsidian-notes-rust-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": ""
+    },
+    "arm64": {
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.0/obsidian-notes-rust-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": ""
+    }
+  },
+  "bin": "obsidian-notes.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/$version/obsidian-notes-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/$version/obsidian-notes-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}

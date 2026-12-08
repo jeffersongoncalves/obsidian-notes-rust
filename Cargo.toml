@@ -1,0 +1,37 @@
+[package]
+name = "obsidian-notes-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Write structured Markdown notes from Claude Code (or any script) into an Obsidian vault: one native obsidian-notes binary."
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/obsidian-notes-rust"
+readme = "README.md"
+keywords = ["obsidian", "markdown", "notes", "claude-code", "cli"]
+categories = ["command-line-utilities"]
+exclude = ["/banners", "/bucket", "/.github"]
+
+[[bin]]
+name = "obsidian-notes"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+deunicode = "1"
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+ureq = { version = "3", default-features = false }
+self_update = { version = "1.3", default-features = false, features = ["ureq", "rustls", "github", "archive-zip", "compression-zip-deflate", "archive-tar", "compression-tar-gz"] }
+self-replace = "1"
+terminal_size = "0.4"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+
+[dev-dependencies]
+mockito = "1.7"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
