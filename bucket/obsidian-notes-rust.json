@@ -6,12 +6,12 @@
   "notes": "Installs as `obsidian-notes`. Run `composer global remove jeffersongoncalves/obsidian-notes-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.0/obsidian-notes-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.1/obsidian-notes-rust-0.1.1-x86_64-pc-windows-msvc.zip",
+      "hash": "b08e8b9b7fae1238bbe85413d59b57d51d5fc12ed0248d03fc5a881d0f7e8350"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.0/obsidian-notes-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.1/obsidian-notes-rust-0.1.1-aarch64-pc-windows-msvc.zip",
+      "hash": "3c74fb6acb4609ab100af85f12502c90fdffa75762ce02506c858a1be5d61192"
     }
   },
   "bin": "obsidian-notes.exe",
