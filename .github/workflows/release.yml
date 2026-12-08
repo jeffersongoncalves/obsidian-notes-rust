@@ -51,7 +51,7 @@ jobs:
           dir="target/${{ matrix.target }}/release"
           mkdir dist
           if [[ "${{ matrix.target }}" == *windows* ]]; then
-            7z a "dist/$name.zip" "./$dirC:/Program Files/Git/obsidian-notes.exe" README.md LICENSE.md
+            7z a "dist/$name.zip" "./$dir/obsidian-notes.exe" README.md LICENSE.md
             archive="dist/$name.zip"
           else
             tar -czf "dist/$name.tar.gz" -C "$dir" obsidian-notes -C "$GITHUB_WORKSPACE" README.md LICENSE.md
