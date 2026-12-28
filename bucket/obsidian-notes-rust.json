@@ -1,17 +1,17 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Write structured Markdown notes from Claude Code (or any script) into an Obsidian vault.",
   "homepage": "https://github.com/jeffersongoncalves/obsidian-notes-rust",
   "license": "MIT",
   "notes": "Installs as `obsidian-notes`. Run `composer global remove jeffersongoncalves/obsidian-notes-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.1/obsidian-notes-rust-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "b08e8b9b7fae1238bbe85413d59b57d51d5fc12ed0248d03fc5a881d0f7e8350"
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.2/obsidian-notes-rust-0.1.2-x86_64-pc-windows-msvc.zip",
+      "hash": "714118f04f0be27fea31ac12b02002aefecc2c5f4e00aaffe70849665ae80580"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.1/obsidian-notes-rust-0.1.1-aarch64-pc-windows-msvc.zip",
-      "hash": "3c74fb6acb4609ab100af85f12502c90fdffa75762ce02506c858a1be5d61192"
+      "url": "https://github.com/jeffersongoncalves/obsidian-notes-rust/releases/download/0.1.2/obsidian-notes-rust-0.1.2-aarch64-pc-windows-msvc.zip",
+      "hash": "362163e3c3d4d0fbfac310f783eccd58f4299e236e2abb93dc49e90b3aceff98"
     }
   },
   "bin": "obsidian-notes.exe",
